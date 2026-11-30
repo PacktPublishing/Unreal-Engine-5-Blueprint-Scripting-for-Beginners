@@ -57,14 +57,14 @@ One bot is a guard; two bots are a security team. Add a second patrol, with its 
 
 **Hints:**
 
-- `PatrolPoints` is already **Instance Editable**, so a second Kismet in the level can have its own list. Place three new Target Points near the checkpoint run and give them to the second bot.
+- `PatrolPoints` is already **Instance Editable**, so a second Kismet in the level can have its own list. Place three new Target Points near the checkpoint pads and give them to the second bot.
 - Add an **Instance Editable** **Linear Color** variable named `BotTint` to `BP_PatrolBot`.
 - In the **Construction Script**, add **Create Dynamic Material Instance** on **Mesh** for **Element Index** `0` and again for `1`, and call **Set Vector Parameter Value** on each with **Parameter Name** `Paint Tint` and `BotTint` as the **Value**. Each bot in the level now shows its own color, even in the editor.
 - Both bots answer the alarm, because both bind to the same dispatcher. Watch them race each other to the switch.
 
 When you're ready to go further, Unreal has three bigger tools for AI. **Behavior Trees** with a **Blackboard** organize decisions into a tree of tasks that the AI controller runs. **StateTree** organizes them as states with transitions, much like the mission state machine from *Chapter 8*. **AI Perception** gives a bot senses, such as sight and hearing, so it can notice the trainee on its own. Everything in this chapter, from the navmesh to the controller and AI MoveTo, is the foundation all three build on.
 
-**About the solution:** Adds a second patrol bot, `Kismet2`, with its own three Target Points (`TP_Route1` to `TP_Route3`) near the checkpoint run. `BP_PatrolBot` gains an **Instance Editable** `BotTint` (Linear Color), applied in the **Construction Script** with **Create Dynamic Material Instance** and **Set Vector Parameter Value** (`Paint Tint`) on both material slots, so each bot shows its own color. Both bots answer the alarm.
+**About the solution:** Adds a second patrol bot, `Kismet2`, with its own three Target Points (`TP_Route1` to `TP_Route3`) near the checkpoint pads. `BP_PatrolBot` gains an **Instance Editable** `BotTint` (Linear Color), applied in the **Construction Script** with **Create Dynamic Material Instance** and **Set Vector Parameter Value** (`Paint Tint`) on both material slots, so each bot shows its own color. Both bots answer the alarm.
 
 ## Figures in this chapter
 
