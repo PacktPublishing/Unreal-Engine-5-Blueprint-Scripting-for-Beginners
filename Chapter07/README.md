@@ -45,7 +45,7 @@ Run through these checks:
 4. Press E on `TokenA`. The token disappears, and the Supervisor prints *Supervisor: task Token reported*. Walk into Door A; it opens.
 5. Press E on the switch. The lever swings up, its light turns green, and the Supervisor prints *Supervisor: task Power reported*. At the same moment, the task lamp turns green.
 6. Walk into Door B. It swings open.
-7. Open the Size Map of `BP_FacilityCharacter` again. The column for `BP_PowerSwitch` has gone, as *Figure 7.21* shows. The title bar now reads *57 total assets*, and the total drops to 36.4 MiB. The character now depends only on the small interface asset and its input action.
+7. Open the Size Map of `BP_FacilityCharacter` again. The column for `BP_PowerSwitch` has gone, as *Figure 7.21* shows. The title bar now reads *57 total assets*, and the total drops to 16.4 MiB. The character now depends only on the small interface asset and its input action.
 
 ## Challenge
 
